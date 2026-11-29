@@ -70,13 +70,36 @@ section{padding:80px 0}
 .contact p{color:var(--slate);font-size:19px;max-width:620px;margin:16px auto 32px}
 .contact .details{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:28px;font-weight:500}
 .contact .details a{color:var(--ink);text-decoration:none}
+.nav-right{display:flex;align-items:center;gap:10px}
+.gh{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+.gh:hover{border-color:var(--ink)}
+.gh .count{display:inline-flex;align-items:center;gap:4px;border-left:1px solid var(--line);padding-left:8px;color:var(--slate)}
+.oss{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:15px;color:var(--slate)}
+.oss a{color:var(--deep);font-weight:600}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:880px;margin:0 auto;text-align:left}
+.contact-card{background:var(--cloud);border-radius:20px;padding:28px}
+.contact-card h3{font-size:21px;margin-bottom:6px}
+.contact .contact-card p.sub{margin:0 0 18px;font-size:16px;color:#33404D;max-width:none}
+.lead-form{display:grid;gap:10px}
+.lead-form input{font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
+.lead-form input:focus{outline:none;border-color:var(--deep)}
+.lead-form button{font:inherit;cursor:pointer;border:0}
+.lead-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.contact .form-note{font-size:13px;color:var(--slate);margin:4px 0 0;max-width:none}
+.contact .form-msg{font-size:15px;margin:0;font-weight:500;max-width:none}
+.form-msg.ok{color:var(--deep)}
+.form-msg.err{color:#B4442C}
+.btn.teal{background:var(--deep)}
+.btn.teal:hover{background:#09695B}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--slate);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer p{margin:0;max-width:760px}
 @media (max-width:860px){
   nav ul{display:none}
   .hero .wrap,.pricing .wrap,.partner{grid-template-columns:1fr}
-  .grid3{grid-template-columns:1fr}
+  .grid3,.contact-grid{grid-template-columns:1fr}
+  .gh .label{display:none}
+  .nav-right .btn{padding:10px 14px;font-size:14px;white-space:nowrap}
   .steps{grid-template-columns:1fr 1fr}
   .partner{padding:32px}
   section{padding:60px 0}
@@ -97,7 +120,14 @@ footer p{margin:0;max-width:760px}
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a class="btn" href="#contact">Book a review</a>
+    <div class="nav-right">
+      <a class="gh" href="https://github.com/jozax-com/jozax" target="_blank" rel="noopener" aria-label="Jozax is open source on GitHub">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        <span class="label">Open source</span>
+        <span class="count"><svg width="14" height="14" viewBox="0 0 16 16" fill="#E3A008" aria-hidden="true"><path d="M8 .25a.75.75 0 01.67.42l1.88 3.81 4.2.61a.75.75 0 01.42 1.28l-3.04 2.96.72 4.19a.75.75 0 01-1.09.79L8 12.33l-3.76 1.98a.75.75 0 01-1.09-.79l.72-4.19L.83 6.37a.75.75 0 01.42-1.28l4.2-.61L7.33.67A.75.75 0 018 .25z"/></svg><span data-stars>Star</span></span>
+      </a>
+      <a class="btn" href="#contact">Book a review</a>
+    </div>
   </div>
 </nav>
 
@@ -111,6 +141,7 @@ footer p{margin:0;max-width:760px}
         <a class="btn" href="#contact">Book a records review</a>
         <a class="btn alt" href="#how">How it works</a>
       </div>
+      <div class="oss">Open source and built in public · <a href="https://github.com/jozax-com/jozax" target="_blank" rel="noopener">★ <span data-stars>Star</span> on GitHub</a></div>
     </div>
     <div class="card-stat">
       <div class="big">£564m</div>
@@ -208,10 +239,25 @@ footer p{margin:0;max-width:760px}
 <section class="contact" id="contact">
   <div class="wrap">
     <h2>Find out what your charity is owed</h2>
-    <p>Book a 30-minute review of your donation records. We will show you how much Gift Aid you could claim, including money from past years.</p>
-    <a class="btn" href="mailto:hi@jozax.com?subject=Gift%20Aid%20review">Email us to book</a>
-    <div class="details">
-      <a href="mailto:hi@jozax.com">hi@jozax.com</a>
+    <p>We will look at your donation records with you and show you how much Gift Aid you could claim, including money from past years.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>We'll get in touch</h3>
+        <p class="sub">Leave your email and we will contact you within one working day.</p>
+        <form class="lead-form" id="lead-form" action="/api/lead" method="post">
+          <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          <input type="email" name="email" required placeholder="you@yourcharity.org.uk" aria-label="Your email" autocomplete="email">
+          <input type="text" name="charity" placeholder="Charity name (optional)" aria-label="Charity name (optional)" autocomplete="organization">
+          <button class="btn" type="submit">Contact me</button>
+          <p class="form-note">We only use your email to talk to you about Gift Aid.</p>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="contact-card">
+        <h3>Book a call now</h3>
+        <p class="sub">Pick a time that suits you for a free 30-minute review. No preparation needed.</p>
+        <a class="btn teal" href="https://calendly.com/m_mohammadi/30min" target="_blank" rel="noopener">Book a 30-minute call</a>
+      </div>
     </div>
   </div>
 </section>
@@ -219,9 +265,51 @@ footer p{margin:0;max-width:760px}
 <footer>
   <div class="wrap">
     <p><sup>1</sup> Source: <a href="https://fundraising.co.uk/2026/02/04/the-great-gift-aid-hunt-2026-charities-chance-to-reclaim-millions/">The Great Gift Aid Hunt 2026</a>, Fundraising UK. * Jozax is not currently VAT-registered, so no VAT is added to our fee. If that changes, we will tell you before it applies.</p>
-    <p>© 2026 Jozax</p>
+    <p>© 2026 Jozax · <a href="https://github.com/jozax-com/jozax" target="_blank" rel="noopener">Open source on GitHub</a></p>
   </div>
 </footer>
+
+<script>
+(function () {
+  // Live GitHub star count. Falls back to the word "Star" if the API is unreachable.
+  fetch('https://api.github.com/repos/jozax-com/jozax')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || typeof d.stargazers_count !== 'number') return;
+      var n = d.stargazers_count.toLocaleString('en-GB');
+      document.querySelectorAll('[data-stars]').forEach(function (el) { el.textContent = n; });
+    })
+    .catch(function () {});
+
+  // Lead form: submit without leaving the page.
+  var form = document.getElementById('lead-form');
+  var msg = document.getElementById('form-msg');
+  if (location.hash === '#thanks') { msg.className = 'form-msg ok'; msg.textContent = 'Thanks! We will be in touch within one working day.'; }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = form.querySelector('button');
+    btn.disabled = true; msg.className = 'form-msg'; msg.textContent = 'Sending…';
+    fetch('/api/lead', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: form.email.value, charity: form.charity.value, website: form.website.value
+      })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok) {
+          form.reset();
+          msg.className = 'form-msg ok'; msg.textContent = 'Thanks! We will be in touch within one working day.';
+        } else {
+          msg.className = 'form-msg err'; msg.textContent = (res.j && res.j.error) || 'Something went wrong. Please try again.';
+        }
+      })
+      .catch(function () { msg.className = 'form-msg err'; msg.textContent = 'Something went wrong. Please try again, or book a call instead.'; })
+      .finally(function () { btn.disabled = false; });
+  });
+})();
+</script>
 
 </body>
 </html>

@@ -29,7 +29,8 @@ Early days. Right now this repository holds the public website, a single static 
 | Path | What it is |
 |---|---|
 | `site/index.html` | The jozax.com landing page (plain HTML and CSS, no build step) |
-| `site/nginx.conf` | nginx server block used to serve the site |
+| `site/nginx.conf` | nginx server block used to serve the site (proxies `/api/lead` to the lead service) |
+| `server/leads/` | Tiny lead capture service behind the "We'll get in touch" form: Python standard library only, saves to CSV, optional email alert via Resend |
 | `assets/` | Logo and brand files |
 
 ## Running the site locally
@@ -44,9 +45,11 @@ python3 -m http.server 8000 --directory site
 
 The site is served by nginx from `/var/www/jozax.com`, with HTTPS from Let's Encrypt (certbot). To deploy, copy `site/index.html` to the web root on the server.
 
+The lead service runs as a hardened systemd unit (`server/leads/jozax-leads.service`) from `/opt/jozax-leads/leads.py`, listening on `127.0.0.1:8787`. Leads go to `/var/lib/jozax-leads/leads.csv`. For an email alert per lead, put `RESEND_API_KEY=...` in `/etc/jozax/leads.env` and restart the service.
+
 ## Contact
 
-Questions, ideas or a charity that wants to take part: **hi@jozax.com**
+Leave your email or book a call at [jozax.com](https://jozax.com/#contact).
 
 ## License
 
