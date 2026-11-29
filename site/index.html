@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jozax · Claim the Gift Aid your charity is owed</title>
+<meta name="description" content="Jozax helps UK charities set up Gift Aid properly, stay audit-ready and recover up to four years of unclaimed Gift Aid. You only pay when HMRC pays you.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F1B2D'/%3E%3Cline x1='28' y1='28' x2='72' y2='72' stroke='%2314B8A6' stroke-width='16' stroke-linecap='round'/%3E%3Cline x1='28' y1='72' x2='72' y2='28' stroke='%23FF7A59' stroke-width='16' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0F1B2D;--teal:#14B8A6;--deep:#0B7A6A;--coral:#FF7A59;--cloud:#F6F8F7;--slate:#5B6B7A;--line:#E3E8E6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+h1,h2,h3,.logo{font-family:"Space Grotesk",sans-serif;letter-spacing:-.02em;line-height:1.15;margin:0}
+a{color:var(--deep)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:28px;color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:12px;font-size:16px}
+.btn:hover{background:#1d2e47}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{padding:88px 0 72px;background:linear-gradient(180deg,var(--cloud),#fff)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;background:#E6F7F4;color:var(--deep);font-weight:600;font-size:14px;padding:6px 12px;border-radius:99px;margin-bottom:20px}
+.hero h1{font-size:clamp(38px,5.2vw,62px);font-weight:700}
+.hero h1 em{font-style:normal;color:var(--deep)}
+.hero p.lead{font-size:20px;color:#33404D;margin:20px 0 32px;max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.card-stat{background:var(--ink);color:#fff;border-radius:24px;padding:36px}
+.card-stat .big{font-family:"Space Grotesk";font-weight:700;font-size:64px;line-height:1;color:var(--teal)}
+.card-stat p{color:#D5DCE2;margin:12px 0 0}
+.card-stat .row{display:flex;justify-content:space-between;border-top:1px solid #2A3A52;margin-top:24px;padding-top:18px;font-size:15px}
+.card-stat .row b{color:#fff;font-family:"Space Grotesk";font-size:22px}
+section{padding:80px 0}
+.sec-head{max-width:680px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,3.6vw,42px)}
+.sec-head p{color:var(--slate);font-size:18px;margin:14px 0 0}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.feature{background:var(--cloud);border-radius:20px;padding:28px}
+.feature .ic{width:44px;height:44px;border-radius:12px;background:var(--ink);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.feature h3{font-size:21px;margin-bottom:8px}
+.feature p{margin:0;color:#33404D;font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{border-top:3px solid var(--teal);padding-top:18px}
+.step:nth-child(4){border-color:var(--coral)}
+.step .n{font-family:"Space Grotesk";font-weight:700;color:var(--slate);font-size:14px}
+.step h3{font-size:20px;margin:6px 0 8px}
+.step p{margin:0;color:#33404D;font-size:16px}
+.pricing{background:var(--ink);color:#fff}
+.pricing .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.pricing h2{font-size:clamp(30px,3.6vw,42px)}
+.pricing p{color:#D5DCE2}
+.price-big{font-family:"Space Grotesk";font-weight:700;font-size:96px;line-height:1;color:var(--teal)}
+.price-box{background:#16253C;border-radius:24px;padding:32px}
+.price-box ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.price-box li{display:flex;gap:10px;align-items:flex-start}
+.price-box li svg{flex:0 0 20px;margin-top:4px}
+.example{margin-top:24px;border-top:1px solid #2A3A52;padding-top:18px;font-size:15px;color:#D5DCE2}
+.partner{background:var(--cloud);border-radius:28px;padding:48px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.partner h2{font-size:clamp(28px,3.2vw,38px)}
+.partner p{color:#33404D;font-size:18px}
+.contact{text-align:center}
+.contact h2{font-size:clamp(32px,4vw,48px)}
+.contact p{color:var(--slate);font-size:19px;max-width:620px;margin:16px auto 32px}
+.contact .details{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:28px;font-weight:500}
+.contact .details a{color:var(--ink);text-decoration:none}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--slate);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer p{margin:0;max-width:760px}
+@media (max-width:860px){
+  nav ul{display:none}
+  .hero .wrap,.pricing .wrap,.partner{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .partner{padding:32px}
+  section{padding:60px 0}
+}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.price-big{font-size:72px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Jozax home">
+      <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><line x1="22" y1="22" x2="78" y2="78" stroke="#14B8A6" stroke-width="20" stroke-linecap="round"/><line x1="22" y1="78" x2="78" y2="22" stroke="#FF7A59" stroke-width="20" stroke-linecap="round" opacity=".92"/></svg>
+      jozax
+    </a>
+    <ul>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn" href="#contact">Book a review</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">For UK charities</span>
+      <h1>Claim the Gift Aid your charity is <em>already owed</em></h1>
+      <p class="lead">Every £100 your supporters give can become £125. Jozax sets up how you collect Gift Aid, keeps you audit-ready, and recovers up to four years you never claimed.</p>
+      <div class="actions">
+        <a class="btn" href="#contact">Book a records review</a>
+        <a class="btn alt" href="#how">How it works</a>
+      </div>
+    </div>
+    <div class="card-stat">
+      <div class="big">£564m</div>
+      <p>of Gift Aid goes unclaimed by UK charities every year.<sup>1</sup></p>
+      <div class="row"><span>Charities that checked old records and found Gift Aid they had missed</span><b>98%</b></div>
+    </div>
+  </div>
+</header>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Built around how small charities really work</h2>
+      <p>Cash collections, bank transfers, spreadsheets and paper envelopes. We take your records as they are and turn them into compliant claims.</p>
+    </div>
+    <div class="grid3">
+      <div class="feature">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></div>
+        <h3>Donor collection, set up properly</h3>
+        <p>Gift Aid declarations built into every way you receive money: online, bank transfers, standing orders, events and contactless.</p>
+      </div>
+      <div class="feature">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Compliant and audit-ready</h3>
+        <p>Every claim links back to a donation and a signed declaration. Your trustees approve every claim before it goes to HMRC.</p>
+      </div>
+      <div class="feature">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Four years of missed Gift Aid</h3>
+        <p>We find past donors, get one declaration that covers their earlier gifts, and claim back up to four years before the deadlines pass.</p>
+      </div>
+      <div class="feature">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></div>
+        <h3>Small donations count too</h3>
+        <p>Cash and contactless gifts of £30 or less earn a top-up through HMRC's Small Donations Scheme, with no declarations needed.</p>
+      </div>
+      <div class="feature">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
+        <h3>Messy records welcome</h3>
+        <p>Bank statements, spreadsheets, photos of donation envelopes. Send them as they are and we turn them into a claim.</p>
+      </div>
+      <div class="feature">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
+        <h3>We come to you</h3>
+        <p>For our founding partners we set everything up in person and train your team until claiming is routine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>From first meeting to money in the bank</h2></div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Review</h3><p>We look at your donation records together and estimate what you could claim.</p></div>
+      <div class="step"><div class="n">02</div><h3>Set up</h3><p>We put declarations and record-keeping into every way you receive donations.</p></div>
+      <div class="step"><div class="n">03</div><h3>Claim</h3><p>We prepare your back-claims and regular claims. Your trustees approve each one.</p></div>
+      <div class="step"><div class="n">04</div><h3>Get paid</h3><p>HMRC pays the Gift Aid. Our fee comes only from what you receive.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div>
+      <h2>Simple pricing. You only pay when HMRC pays you.</h2>
+      <p>No setup fee, no subscription, no invoice for work that finds nothing.</p>
+    </div>
+    <div class="price-box">
+      <div class="price-big">20%</div>
+      <p style="margin:8px 0 0">of the Gift Aid we process. No VAT.*</p>
+      <ul>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>In-person setup and training included</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Back-claims for up to four years</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Small Donations Scheme claims</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Audit-ready records for every claim</li>
+      </ul>
+      <div class="example">Example: on £10,000 of eligible donations HMRC adds £2,500. You keep £2,000 and our fee is £500.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="partner">
+      <div>
+        <h2>Become a founding partner</h2>
+        <p>We are working closely with a small group of charities first. We come to you, sit with your team, set everything up and stay until claiming Gift Aid is part of your routine.</p>
+      </div>
+      <div><a class="btn" href="#contact">Talk to us</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Find out what your charity is owed</h2>
+    <p>Book a 30-minute review of your donation records. We will show you how much Gift Aid you could claim, including money from past years.</p>
+    <a class="btn" href="mailto:hi@jozax.com?subject=Gift%20Aid%20review">Email us to book</a>
+    <div class="details">
+      <a href="mailto:hi@jozax.com">hi@jozax.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><sup>1</sup> Source: <a href="https://fundraising.co.uk/2026/02/04/the-great-gift-aid-hunt-2026-charities-chance-to-reclaim-millions/">The Great Gift Aid Hunt 2026</a>, Fundraising UK. * Jozax is not currently VAT-registered, so no VAT is added to our fee. If that changes, we will tell you before it applies.</p>
+    <p>© 2026 Jozax</p>
+  </div>
+</footer>
+
+</body>
+</html>
