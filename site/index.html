@@ -62,6 +62,14 @@ section{padding:80px 0}
 .price-box li{display:flex;gap:10px;align-items:flex-start}
 .price-box li svg{flex:0 0 20px;margin-top:4px}
 .example{margin-top:24px;border-top:1px solid #2A3A52;padding-top:18px;font-size:15px;color:#D5DCE2}
+.calc{margin:20px 0 0;border:1px solid #2A3A52;border-radius:16px;padding:16px 18px;font-size:15px}
+.calc .cap{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#8FA1B3;margin:0 0 8px}
+.calc .r{display:flex;justify-content:space-between;gap:12px;padding:5px 0;color:#D5DCE2}
+.calc .r b{font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+.calc .r.sum{border-top:1px solid #2A3A52;margin-top:4px;padding-top:9px}
+.calc .r.fee b{color:var(--coral)}
+.calc .r.net{border-top:1px solid #2A3A52;margin-top:4px;padding-top:9px;color:#fff;font-weight:600}
+.calc .r.net b{color:var(--teal);font-size:18px}
 .partner{background:var(--cloud);border-radius:28px;padding:48px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
 .partner h2{font-size:clamp(28px,3.2vw,38px)}
 .partner p{color:#33404D;font-size:18px}
@@ -105,6 +113,7 @@ footer p{margin:0;max-width:760px}
   section{padding:60px 0}
 }
 @media (max-width:520px){.steps{grid-template-columns:1fr}.price-big{font-size:72px}}
+@media (max-width:420px){.gh .count{display:none}.calc{padding:14px}}
 </style>
 </head>
 <body>
@@ -208,18 +217,27 @@ footer p{margin:0;max-width:760px}
   <div class="wrap">
     <div>
       <h2>Simple pricing. You only pay when HMRC pays you.</h2>
+      <p>We charge 2.9% of the total and take it from the Gift Aid HMRC pays, so you never pay anything up front. Every £100 donated becomes <b style="color:#fff">£121.37</b> for your charity instead of £100.</p>
       <p>No setup fee, no subscription, no invoice for work that finds nothing.</p>
     </div>
     <div class="price-box">
-      <div class="price-big">20%</div>
-      <p style="margin:8px 0 0">of the Gift Aid we process. No VAT.*</p>
+      <div class="price-big">2.9%</div>
+      <p style="margin:8px 0 0">of the total: the donation plus its Gift Aid. No VAT.*</p>
+      <div class="calc" aria-label="Worked example">
+        <p class="cap">Example: one £100 donation</p>
+        <div class="r"><span>Donation</span><b>£100.00</b></div>
+        <div class="r"><span>Gift Aid from HMRC</span><b>+ £25.00</b></div>
+        <div class="r sum"><span>Total</span><b>£125.00</b></div>
+        <div class="r fee"><span>Our fee: 2.9% of £125</span><b>− £3.63</b></div>
+        <div class="r net"><span>Your charity receives</span><b>£121.37</b></div>
+      </div>
       <ul>
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>In-person setup and training included</li>
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Back-claims for up to four years</li>
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Small Donations Scheme claims</li>
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Audit-ready records for every claim</li>
       </ul>
-      <div class="example">Example: on £10,000 of eligible donations HMRC adds £2,500. You keep £2,000 and our fee is £500.</div>
+      <div class="example">At scale: on £10,000 of eligible donations HMRC adds £2,500. Our fee is £362.50, so your charity is £2,137.50 better off.</div>
     </div>
   </div>
 </section>
